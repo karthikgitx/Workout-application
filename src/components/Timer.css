@@ -1,0 +1,71 @@
+
+.timer-container {
+  max-width: 400px;
+  margin: 60px auto;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(31, 30, 30, 0.2);
+  text-align: center;
+  background: #f9fafc;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+h2 {
+  margin-bottom: 20px;
+  color: white;
+}
+
+.time-input {
+  padding: 10px;
+  width: 80%;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  border: 1px solid #141414;
+  font-size: 16px;
+}
+
+.time-display {
+  font-size: 48px;
+  font-weight: bold;
+  margin: 20px 0;
+  color: rgb(19, 18, 18);
+}
+
+.row-buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+.row-buttons button,
+.center-button button {
+  flex: 1;
+  margin: 0 5px;
+  padding: 12px 0;
+  font-size: 15px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background-color: black;
+  color: white;
+  transition: background 0.5s ease;
+}
+
+.row-buttons button:hover,
+.center-button button:hover {
+  background-color: #333634;
+  color: rgb(11, 10, 10);
+}
+
+.center-button {
+  display: flex;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.completed-msg {
+  color: #111212;
+  margin-top: 20px;
+  font-weight: bold;
+  font-size: 18px;
+}
